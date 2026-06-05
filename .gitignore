@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# 대용량 데이터 파일 제외
+data/amazon_reviews.csv
+data/*.pkl
+
+# Word 임시 파일
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db

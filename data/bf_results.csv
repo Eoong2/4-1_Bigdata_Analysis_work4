@@ -1,0 +1,7 @@
+algorithm,param_size,param_num_hashes,total_items,unique_items,false_positive_rate,false_negative_rate,accuracy,memory_bytes,memory_kb,ground_truth_memory_kb,memory_saving_ratio,insert_time_sec,total_time_sec,throughput_per_sec
+Bloom Filter,50000,3,200000,4715,0.0154,0.0,0.9846,6251,6.1,128.21,21.0,0.6932,0.7187,288515.0
+Bloom Filter,100000,5,200000,4715,0.0007,0.0,0.9993,12501,12.21,128.21,10.5,0.8404,0.8733,237988.0
+Bloom Filter,500000,7,200000,4715,0.0,0.0,1.0,62501,61.04,128.21,2.1,1.0047,1.048,199072.0
+Bloom Filter,1000000,3,200000,4715,0.0001,0.0,0.9999,125001,122.07,128.21,1.05,0.769,0.7929,260082.0
+Bloom Filter,1000000,7,200000,4715,0.0,0.0,1.0,125001,122.07,128.21,1.05,1.0612,1.1017,188462.0
+Bloom Filter,2000000,10,200000,4715,0.0,0.0,1.0,250001,244.14,128.21,0.53,1.3235,1.384,151118.0
